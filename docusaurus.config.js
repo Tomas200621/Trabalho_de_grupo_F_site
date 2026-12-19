@@ -5,7 +5,7 @@ import {themes as prismThemes} from 'prism-react-renderer';
 const config = {
   title: 'Gestão de Hotel',
   tagline: 'Quartos, clientes, reservas e funcionários num só programa de consola.',
-  favicon: 'img/favicon.ico',
+  favicon: 'img/favicon.svg',
 
   future: {v4: true},
 
@@ -69,6 +69,7 @@ const config = {
               {label: 'Introdução', to: '/docs/intro'},
               {label: 'Instalação', to: '/docs/instalacao'},
               {label: 'Estruturas de dados', to: '/docs/estruturas-de-dados'},
+              {label: 'Roteiro', to: '/docs/roteiro'},
             ],
           },
           {
