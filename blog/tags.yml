@@ -1,0 +1,14 @@
+projeto:
+  label: Projeto
+  permalink: /projeto
+  description: Decisões e marcos do desenvolvimento.
+
+git:
+  label: Git
+  permalink: /git
+  description: Ramos, commits e colaboração.
+
+python:
+  label: Python
+  permalink: /python
+  description: Código e módulos da aplicação.
