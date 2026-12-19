@@ -1,0 +1,5 @@
+{
+  "label": "Módulos",
+  "position": 3,
+  "link": {"type": "generated-index", "description": "O que cada módulo da aplicação permite fazer."}
+}

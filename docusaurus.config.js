@@ -1,43 +1,25 @@
 // @ts-check
-// `@type` JSDoc annotations allow editor autocompletion and type checking
-// (when paired with `@ts-check`).
-// There are various equivalent ways to declare your Docusaurus config.
-// See: https://docusaurus.io/docs/api/docusaurus-config
-
 import {themes as prismThemes} from 'prism-react-renderer';
-
-// This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'My Site',
-  tagline: 'Dinosaurs are cool',
+  title: 'Gestão de Hotel',
+  tagline: 'Quartos, clientes, reservas e funcionários num só programa de consola.',
   favicon: 'img/favicon.ico',
 
-  // Future flags, see https://docusaurus.io/docs/api/docusaurus-config#future
-  future: {
-    v4: true, // Improve compatibility with the upcoming Docusaurus v4
-  },
+  future: {v4: true},
 
-  // Set the production url of your site here
-  url: 'https://github.com',
-  // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
+    url: 'https://tomas200621.github.io',
   baseUrl: '/Trabalho_de_grupo_F_site/',
-
-  // GitHub pages deployment config.
-  // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'Tomás, Gabriel, Ricardo', // Usually your GitHub org/user name.
-  projectName: 'Trabalho_de_grupo_F_site', // Usually your repo name.
+  organizationName: 'Tomas200621',
+  projectName: 'Trabalho_de_grupo_F_site',
+  trailingSlash: false,
 
   onBrokenLinks: 'throw',
 
-  // Even if you don't use internationalization, you can use this field to set
-  // useful metadata like html lang. For example, if your site is Chinese, you
-  // may want to replace "en" with "zh-Hans".
   i18n: {
-    defaultLocale: 'en',
-    locales: ['en'],
+    defaultLocale: 'pt-PT',
+    locales: ['pt-PT'],
   },
 
   presets: [
@@ -47,29 +29,16 @@ const config = {
       ({
         docs: {
           sidebarPath: './sidebars.js',
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+          editUrl: 'https://github.com/Tomas200621/Trabalho_de_grupo_F_site/tree/master/',
         },
         blog: {
           showReadingTime: true,
-          feedOptions: {
-            type: ['rss', 'atom'],
-            xslt: true,
-          },
-          // Please change this to your repo.
-          // Remove this to remove the "edit this page" links.
-          editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
-          // Useful options to enforce blogging best practices
+          editUrl: 'https://github.com/Tomas200621/Trabalho_de_grupo_F_site/tree/master/',
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
           onUntruncatedBlogPosts: 'warn',
         },
-        theme: {
-          customCss: './src/css/custom.css',
-        },
+        theme: {customCss: './src/css/custom.css'},
       }),
     ],
   ],
@@ -77,27 +46,15 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      // Replace with your project's social card
-      image: 'img/docusaurus-social-card.jpg',
-      colorMode: {
-        respectPrefersColorScheme: true,
-      },
+      colorMode: {respectPrefersColorScheme: true},
       navbar: {
-        title: 'My Site',
-        logo: {
-          alt: 'My Site Logo',
-          src: 'img/logo.svg',
-        },
+        title: 'Gestão de Hotel',
+        logo: {alt: 'Logótipo Gestão de Hotel', src: 'img/logo.svg'},
         items: [
+          {type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: 'Documentação'},
+          {to: '/blog', label: 'Diário do projeto', position: 'left'},
           {
-            type: 'docSidebar',
-            sidebarId: 'tutorialSidebar',
-            position: 'left',
-            label: 'Tutorial',
-          },
-          {to: '/blog', label: 'Blog', position: 'left'},
-          {
-            href: 'https://github.com/facebook/docusaurus',
+            href: 'https://github.com/Gameboy147/Trabalho-de-grupo-F',
             label: 'GitHub',
             position: 'right',
           },
@@ -107,50 +64,37 @@ const config = {
         style: 'dark',
         links: [
           {
-            title: 'Docs',
+            title: 'Documentação',
             items: [
-              {
-                label: 'Tutorial',
-                to: '/docs/intro',
-              },
+              {label: 'Introdução', to: '/docs/intro'},
+              {label: 'Instalação', to: '/docs/instalacao'},
+              {label: 'Estruturas de dados', to: '/docs/estruturas-de-dados'},
             ],
           },
           {
-            title: 'Community',
+            title: 'Projeto',
             items: [
-              {
-                label: 'Stack Overflow',
-                href: 'https://stackoverflow.com/questions/tagged/docusaurus',
-              },
-              {
-                label: 'Discord',
-                href: 'https://discordapp.com/invite/docusaurus',
-              },
-              {
-                label: 'X',
-                href: 'https://x.com/docusaurus',
-              },
+              {label: 'Código da aplicação', href: 'https://github.com/Gameboy147/Trabalho-de-grupo-F'},
+              {label: 'Issues', href: 'https://github.com/Gameboy147/Trabalho-de-grupo-F/issues'},
+              {label: 'Repositório do site', href: 'https://github.com/Tomas200621/Trabalho_de_grupo_F_site'},
+              {label: 'Diário do projeto', to: '/blog'},
             ],
           },
           {
-            title: 'More',
+            title: 'Equipa',
             items: [
-              {
-                label: 'Blog',
-                to: '/blog',
-              },
-              {
-                label: 'GitHub',
-                href: 'https://github.com/facebook/docusaurus',
-              },
+              {label: 'Gabriel Azevedo', href: 'mailto:a94090@ualg.pt'},
+              {label: 'Tomás Afonso', href: 'mailto:a90471@ualg.pt'},
+              {label: 'Ricardo Bumbar', href: 'mailto:a94106@ualg.pt'},
             ],
           },
         ],
-        copyright: `Copyright © ${new Date().getFullYear()} My Project, Inc. Built with Docusaurus.`,
+        copyright: `Trabalho prático de Ambientes de Desenvolvimento Colaborativo · ISE, Universidade do Algarve · ${new Date().getFullYear()}`,
       },
       prism: {
         theme: prismThemes.github,
         darkTheme: prismThemes.dracula,
+        additionalLanguages: ['bash', 'json', 'python'],
       },
     }),
 };

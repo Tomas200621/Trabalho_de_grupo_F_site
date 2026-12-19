@@ -1,25 +1,14 @@
-yangshun:
-  name: Yangshun Tay
-  title: Ex-Meta Staff Engineer, Co-founder GreatFrontEnd
-  url: https://linkedin.com/in/yangshun
-  image_url: https://github.com/yangshun.png
-  page: true
-  socials:
-    x: yangshunz
-    linkedin: yangshun
-    github: yangshun
-    newsletter: https://www.greatfrontend.com
+gabriel:
+  name: Gabriel Azevedo
+  title: Aluno a94090
+  email: a94090@ualg.pt
 
-slorber:
-  name: Sébastien Lorber
-  title: Docusaurus maintainer
-  url: https://sebastienlorber.com
-  image_url: https://github.com/slorber.png
-  page:
-    # customize the url of the author page at /blog/authors/<permalink>
-    permalink: '/all-sebastien-lorber-articles'
-  socials:
-    x: sebastienlorber
-    linkedin: sebastienlorber
-    github: slorber
-    newsletter: https://thisweekinreact.com
+tomas:
+  name: Tomás Afonso
+  title: Aluno a90471
+  email: a90471@ualg.pt
+
+ricardo:
+  name: Ricardo Bumbar
+  title: Aluno a94106
+  email: a94106@ualg.pt

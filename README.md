@@ -1,43 +1,23 @@
-# Website
+# Site – Gestão de Hotel (Trabalho de grupo F)
 
-This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
+Site em [Docusaurus](https://docusaurus.io/) que divulga a aplicação de gestão de hotel desenvolvida no TP2
+([Trabalho-de-grupo-F](https://github.com/Gameboy147/Trabalho-de-grupo-F)).
 
-## Installation
+Publicado em: https://tomas200621.github.io/Trabalho_de_grupo_F_site/
+
+## Desenvolvimento local
 
 ```bash
 npm install
+npm start        # http://localhost:3000/Trabalho_de_grupo_F_site/
+npm run build    # gera a pasta build/
 ```
 
-**Note**: feel free to use the package manager of your choice.
+## Publicação
 
-## Local Development
+Um *push* para `master` publica o site no GitHub Pages através do workflow `Deploy to GitHub Pages`.
+Os Pull Requests para `master` correm o workflow `Test deployment`.
 
-```bash
-npm run start
-```
+## Equipa
 
-This command starts a local development server and opens up a browser window. Most changes are reflected live without having to restart the server.
-
-## Build
-
-```bash
-npm run build
-```
-
-This command generates static content into the `build` directory and can be served using any static contents hosting service.
-
-## Deployment
-
-Using SSH:
-
-```bash
-USE_SSH=true npm run deploy
-```
-
-Not using SSH:
-
-```bash
-GIT_USER=<Your GitHub username> npm run deploy
-```
-
-If you are using GitHub Pages for hosting, this command is a convenient way to build the website and push to the `gh-pages` branch.
+Gabriel Azevedo (a94090) · Tomás Afonso (a90471) · Ricardo Bumbar (a94106)

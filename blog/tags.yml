@@ -1,19 +1,14 @@
-facebook:
-  label: Facebook
-  permalink: /facebook
-  description: Facebook tag description
+projeto:
+  label: Projeto
+  permalink: /projeto
+  description: Decisões e marcos do desenvolvimento.
 
-hello:
-  label: Hello
-  permalink: /hello
-  description: Hello tag description
+git:
+  label: Git
+  permalink: /git
+  description: Ramos, commits e colaboração.
 
-docusaurus:
-  label: Docusaurus
-  permalink: /docusaurus
-  description: Docusaurus tag description
-
-hola:
-  label: Hola
-  permalink: /hola
-  description: Hola tag description
+python:
+  label: Python
+  permalink: /python
+  description: Código e módulos da aplicação.
