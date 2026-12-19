@@ -1,0 +1,59 @@
+---
+sidebar_position: 2
+title: Instalação
+---
+
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
+# Instalação
+
+## Requisitos
+
+- **Python 3.10 ou superior**, porque o código usa `match/case` e anotações como `dict | None`.
+- **Git**, para clonar o repositório.
+
+Não é preciso instalar nenhuma biblioteca.
+
+## Passos
+
+<Tabs groupId="sistema">
+  <TabItem value="win" label="Windows" default>
+
+```bash
+git clone https://github.com/Gameboy147/Trabalho-de-grupo-F.git
+cd Trabalho-de-grupo-F
+python main.py
+```
+
+  </TabItem>
+  <TabItem value="unix" label="Linux e macOS">
+
+```bash
+git clone https://github.com/Gameboy147/Trabalho-de-grupo-F.git
+cd Trabalho-de-grupo-F
+python3 main.py
+```
+
+  </TabItem>
+</Tabs>
+
+## Menu principal
+
+Ao arrancar, a aplicação mostra:
+
+```text
+========== MENU PRINCIPAL ==========
+1 - Gestão de Quartos
+2 - Gestão de Clientes
+3 - Gestão de Reservas
+4 - Gestão de Funcionários
+5 - Sair
+====================================
+```
+
+Escreva o número da opção e prima Enter.
+
+:::info
+Os ficheiros JSON são criados ou atualizados na pasta onde executa o programa. Execute sempre `python main.py` a partir da pasta do projeto.
+:::
