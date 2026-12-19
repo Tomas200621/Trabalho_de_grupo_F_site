@@ -21,3 +21,13 @@ Os Pull Requests para `master` correm o workflow `Test deployment`.
 ## Equipa
 
 Gabriel Azevedo (a94090) · Tomás Afonso (a90471) · Ricardo Bumbar (a94106)
+
+## Estrutura do site
+
+| Pasta ou ficheiro | Conteúdo |
+|---|---|
+| `docs/` | Páginas da documentação, em Markdown |
+| `blog/` | Artigos do diário do projeto |
+| `src/pages/` | Página inicial |
+| `docusaurus.config.js` | Título, menu e rodapé |
+| `.github/workflows/` | Publicação e teste automáticos |

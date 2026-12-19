@@ -14,3 +14,10 @@ O que ainda queremos acrescentar:
 - [ ] Ligação entre reservas, clientes e quartos, com verificação de disponibilidade
 - [ ] Cálculo automático do preço da reserva
 - [ ] Relatórios de ocupação e receitas
+
+## Tarefas do site (TP3)
+
+- [x] Criar o site com Docusaurus
+- [x] Publicar no GitHub Pages com GitHub Actions
+- [ ] Acrescentar capturas de ecrã da aplicação
+- [ ] Documentar o backlog do TP1
