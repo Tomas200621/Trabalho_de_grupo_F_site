@@ -53,7 +53,7 @@ export default function Home() {
         <section className={styles.start}>
           <div className="container">
             <Heading as="h2">Começar em três comandos</Heading>
-            <p>Só precisa de Python 3.10 ou superior e de Git. Não há nada mais para instalar.</p>
+            <p>Só precisa de Python 3.10 ou superior e de Git. Não há nada mais para instalar: sem bibliotecas externas e sem base de dados.</p>
             <pre className={styles.commands}>
               <code>{`git clone https://github.com/Gameboy147/Trabalho-de-grupo-F.git
 cd Trabalho-de-grupo-F
