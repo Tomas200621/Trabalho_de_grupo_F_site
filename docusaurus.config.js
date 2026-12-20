@@ -52,7 +52,7 @@ const config = {
         logo: {alt: 'Logótipo Gestão de Hotel', src: 'img/logo.svg'},
         items: [
           {type: 'docSidebar', sidebarId: 'docsSidebar', position: 'left', label: 'Documentação'},
-          {to: '/blog', label: 'Diário do projeto', position: 'left'},
+          {to: '/blog', label: 'Blog do projeto', position: 'left'},
           {
             href: 'https://github.com/Gameboy147/Trabalho-de-grupo-F',
             label: 'GitHub',
